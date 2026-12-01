@@ -1,45 +1,72 @@
 {
-  "timestamp": 1796039767,
+  "timestamp": 1796085127,
   "status": "NOMINAL",
-  "active_threats": 4,
-  "blocked_ips": 1413720,
+  "active_threats": 7,
+  "blocked_ips": 1429059,
   "ci_runner": "Synapse-XDR Cloud Automation Engine",
   "pipeline": "secure",
   "events": [
     {
-      "event_id": "INC-AUTO-46312",
-      "timestamp": 1796037095,
-      "source_ip": "36.255.236.0",
+      "event_id": "INC-AUTO-27029",
+      "timestamp": 1796082724,
+      "source_ip": "203.34.188.0",
       "target_asset": "auth-service-v2",
-      "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
-      "severity_score": 8.8,
+      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
+      "severity_score": 8.6,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-21142",
-      "timestamp": 1796036359,
-      "source_ip": "104.193.228.0",
+      "event_id": "INC-AUTO-96003",
+      "timestamp": 1796081841,
+      "source_ip": "5.231.63.0",
+      "target_asset": "payment-gateway-api",
+      "alert_message": "Malicious C2 Beacon Ingress Connection",
+      "severity_score": 9.1,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-78784",
+      "timestamp": 1796082554,
+      "source_ip": "202.37.164.0",
       "target_asset": "cluster-master-node",
+      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
+      "severity_score": 8.6,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-51189",
+      "timestamp": 1796084016,
+      "source_ip": "202.78.0.0",
+      "target_asset": "prod-worker-db-04",
       "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
       "severity_score": 9.2,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-43959",
-      "timestamp": 1796037519,
-      "source_ip": "204.130.195.0",
+      "event_id": "INC-AUTO-19245",
+      "timestamp": 1796083438,
+      "source_ip": "199.180.14.0",
       "target_asset": "prod-worker-db-04",
       "alert_message": "Malicious C2 Beacon Ingress Connection",
       "severity_score": 9.1,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-58842",
-      "timestamp": 1796038082,
-      "source_ip": "203.57.26.0",
+      "event_id": "INC-AUTO-58292",
+      "timestamp": 1796084198,
+      "source_ip": "161.60.0.0",
       "target_asset": "payment-gateway-api",
-      "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
-      "severity_score": 8.8,
+      "alert_message": "Ransomware Process Activity: Unauthorized File Encryption",
+      "severity_score": 9.9,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-71565",
+      "timestamp": 1796082970,
+      "source_ip": "202.50.64.0",
+      "target_asset": "auth-service-v2",
+      "alert_message": "Malicious C2 Beacon Ingress Connection",
+      "severity_score": 9.1,
       "soar_triggered": true
     }
   ]
