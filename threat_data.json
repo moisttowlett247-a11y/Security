@@ -1,63 +1,36 @@
 {
-  "timestamp": 1796220316,
+  "timestamp": 1796315261,
   "status": "NOMINAL",
-  "active_threats": 6,
-  "blocked_ips": 1407430,
+  "active_threats": 3,
+  "blocked_ips": 1432008,
   "ci_runner": "Synapse-XDR Cloud Automation Engine",
   "pipeline": "secure",
   "events": [
     {
-      "event_id": "INC-AUTO-52360",
-      "timestamp": 1796218908,
-      "source_ip": "202.37.156.0",
+      "event_id": "INC-AUTO-22001",
+      "timestamp": 1796313592,
+      "source_ip": "202.162.68.0",
       "target_asset": "payment-gateway-api",
-      "alert_message": "Malicious C2 Beacon Ingress Connection",
-      "severity_score": 9.1,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-39738",
-      "timestamp": 1796216948,
-      "source_ip": "76.74.0.0",
-      "target_asset": "payment-gateway-api",
-      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
-      "severity_score": 9.5,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-23697",
-      "timestamp": 1796217611,
-      "source_ip": "5.175.182.0",
-      "target_asset": "gateway-router-01",
-      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
-      "severity_score": 9.5,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-77696",
-      "timestamp": 1796219692,
-      "source_ip": "203.24.8.0",
-      "target_asset": "gateway-router-01",
       "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
       "severity_score": 8.8,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-81426",
-      "timestamp": 1796217929,
-      "source_ip": "203.28.194.0",
-      "target_asset": "cluster-master-node",
-      "alert_message": "Malicious C2 Beacon Ingress Connection",
-      "severity_score": 9.1,
+      "event_id": "INC-AUTO-63302",
+      "timestamp": 1796311685,
+      "source_ip": "203.55.61.0",
+      "target_asset": "auth-service-v2",
+      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
+      "severity_score": 9.2,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-98872",
-      "timestamp": 1796219234,
-      "source_ip": "202.1.114.0",
+      "event_id": "INC-AUTO-84475",
+      "timestamp": 1796311965,
+      "source_ip": "202.36.88.0",
       "target_asset": "prod-worker-db-04",
-      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
-      "severity_score": 9.5,
+      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
+      "severity_score": 8.6,
       "soar_triggered": true
     }
   ]
