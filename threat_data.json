@@ -1,81 +1,63 @@
 {
-  "timestamp": 1796429369,
+  "timestamp": 1796456031,
   "status": "NOMINAL",
-  "active_threats": 8,
-  "blocked_ips": 1407643,
+  "active_threats": 6,
+  "blocked_ips": 1428036,
   "ci_runner": "Synapse-XDR Cloud Automation Engine",
   "pipeline": "secure",
   "events": [
     {
-      "event_id": "INC-AUTO-53273",
-      "timestamp": 1796426983,
-      "source_ip": "203.24.218.0",
-      "target_asset": "auth-service-v2",
-      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
-      "severity_score": 9.5,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-60097",
-      "timestamp": 1796427355,
-      "source_ip": "203.10.105.0",
+      "event_id": "INC-AUTO-96893",
+      "timestamp": 1796453566,
+      "source_ip": "202.36.148.0",
       "target_asset": "gateway-router-01",
       "alert_message": "Ransomware Process Activity: Unauthorized File Encryption",
       "severity_score": 9.9,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-98891",
-      "timestamp": 1796427318,
-      "source_ip": "203.21.16.0",
+      "event_id": "INC-AUTO-24197",
+      "timestamp": 1796454074,
+      "source_ip": "203.25.172.0",
       "target_asset": "cluster-master-node",
-      "alert_message": "Malicious C2 Beacon Ingress Connection",
-      "severity_score": 9.1,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-39755",
-      "timestamp": 1796427808,
-      "source_ip": "193.243.0.0",
-      "target_asset": "cluster-master-node",
-      "alert_message": "Malicious C2 Beacon Ingress Connection",
-      "severity_score": 9.1,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-13519",
-      "timestamp": 1796425977,
-      "source_ip": "203.27.216.0",
-      "target_asset": "auth-service-v2",
-      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
-      "severity_score": 9.2,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-85727",
-      "timestamp": 1796428477,
-      "source_ip": "203.30.238.0",
-      "target_asset": "auth-service-v2",
-      "alert_message": "Brute Force SSH Login Attempt Detected",
-      "severity_score": 7.5,
-      "soar_triggered": false
-    },
-    {
-      "event_id": "INC-AUTO-86694",
-      "timestamp": 1796428467,
-      "source_ip": "203.30.153.0",
-      "target_asset": "gateway-router-01",
-      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
-      "severity_score": 9.2,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-67858",
-      "timestamp": 1796428839,
-      "source_ip": "203.21.148.0",
-      "target_asset": "payment-gateway-api",
       "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
       "severity_score": 8.6,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-90879",
+      "timestamp": 1796453891,
+      "source_ip": "192.231.144.0",
+      "target_asset": "prod-worker-db-04",
+      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
+      "severity_score": 9.2,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-75664",
+      "timestamp": 1796455488,
+      "source_ip": "203.57.26.0",
+      "target_asset": "auth-service-v2",
+      "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
+      "severity_score": 8.8,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-22194",
+      "timestamp": 1796455049,
+      "source_ip": "111.92.224.0",
+      "target_asset": "auth-service-v2",
+      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
+      "severity_score": 9.5,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-10653",
+      "timestamp": 1796455281,
+      "source_ip": "203.20.231.0",
+      "target_asset": "payment-gateway-api",
+      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
+      "severity_score": 9.2,
       "soar_triggered": true
     }
   ]
