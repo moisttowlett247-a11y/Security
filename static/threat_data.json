@@ -1,54 +1,72 @@
 {
-  "timestamp": 1797532619,
+  "timestamp": 1797546386,
   "status": "NOMINAL",
-  "active_threats": 5,
-  "blocked_ips": 1408869,
+  "active_threats": 7,
+  "blocked_ips": 1435079,
   "ci_runner": "Synapse-XDR Cloud Automation Engine",
   "pipeline": "secure",
   "events": [
     {
-      "event_id": "INC-AUTO-17150",
-      "timestamp": 1797531393,
-      "source_ip": "203.21.23.0",
+      "event_id": "INC-AUTO-16132",
+      "timestamp": 1797543860,
+      "source_ip": "202.73.160.0",
       "target_asset": "auth-service-v2",
       "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
       "severity_score": 8.6,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-96552",
-      "timestamp": 1797532469,
-      "source_ip": "103.1.43.0",
+      "event_id": "INC-AUTO-52363",
+      "timestamp": 1797543166,
+      "source_ip": "42.99.116.0",
       "target_asset": "gateway-router-01",
-      "alert_message": "Ransomware Process Activity: Unauthorized File Encryption",
-      "severity_score": 9.9,
+      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
+      "severity_score": 8.6,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-57133",
-      "timestamp": 1797531395,
-      "source_ip": "203.21.73.0",
-      "target_asset": "gateway-router-01",
-      "alert_message": "Brute Force SSH Login Attempt Detected",
-      "severity_score": 7.5,
-      "soar_triggered": false
-    },
-    {
-      "event_id": "INC-AUTO-94436",
-      "timestamp": 1797529625,
-      "source_ip": "130.12.44.0",
-      "target_asset": "gateway-router-01",
-      "alert_message": "Ransomware Process Activity: Unauthorized File Encryption",
-      "severity_score": 9.9,
+      "event_id": "INC-AUTO-61672",
+      "timestamp": 1797543193,
+      "source_ip": "192.94.243.0",
+      "target_asset": "auth-service-v2",
+      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
+      "severity_score": 8.6,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-43179",
-      "timestamp": 1797531741,
-      "source_ip": "203.23.132.0",
+      "event_id": "INC-AUTO-46372",
+      "timestamp": 1797544266,
+      "source_ip": "103.242.87.0",
+      "target_asset": "prod-worker-db-04",
+      "alert_message": "Malicious C2 Beacon Ingress Connection",
+      "severity_score": 9.1,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-72356",
+      "timestamp": 1797545107,
+      "source_ip": "203.57.59.0",
       "target_asset": "payment-gateway-api",
-      "alert_message": "Ransomware Process Activity: Unauthorized File Encryption",
-      "severity_score": 9.9,
+      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
+      "severity_score": 8.6,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-41074",
+      "timestamp": 1797544009,
+      "source_ip": "181.232.172.0",
+      "target_asset": "gateway-router-01",
+      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
+      "severity_score": 9.2,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-90392",
+      "timestamp": 1797543412,
+      "source_ip": "203.7.152.0",
+      "target_asset": "auth-service-v2",
+      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
+      "severity_score": 9.2,
       "soar_triggered": true
     }
   ]
