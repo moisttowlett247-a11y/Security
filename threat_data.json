@@ -1,63 +1,45 @@
 {
-  "timestamp": 1797601556,
+  "timestamp": 1797618261,
   "status": "NOMINAL",
-  "active_threats": 6,
-  "blocked_ips": 1430595,
+  "active_threats": 4,
+  "blocked_ips": 1445209,
   "ci_runner": "Synapse-XDR Cloud Automation Engine",
   "pipeline": "secure",
   "events": [
     {
-      "event_id": "INC-AUTO-15953",
-      "timestamp": 1797600373,
-      "source_ip": "203.33.134.0",
-      "target_asset": "prod-worker-db-04",
-      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
-      "severity_score": 8.6,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-30181",
-      "timestamp": 1797599926,
-      "source_ip": "45.74.252.0",
-      "target_asset": "prod-worker-db-04",
-      "alert_message": "Brute Force SSH Login Attempt Detected",
-      "severity_score": 7.5,
-      "soar_triggered": false
-    },
-    {
-      "event_id": "INC-AUTO-36601",
-      "timestamp": 1797599179,
-      "source_ip": "203.24.241.0",
-      "target_asset": "payment-gateway-api",
-      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
-      "severity_score": 8.6,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-97700",
-      "timestamp": 1797599441,
-      "source_ip": "203.20.132.0",
-      "target_asset": "payment-gateway-api",
-      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
-      "severity_score": 9.5,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-78184",
-      "timestamp": 1797600268,
-      "source_ip": "103.228.196.0",
+      "event_id": "INC-AUTO-27524",
+      "timestamp": 1797615831,
+      "source_ip": "203.55.96.0",
       "target_asset": "prod-worker-db-04",
       "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
       "severity_score": 9.2,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-20795",
-      "timestamp": 1797598985,
-      "source_ip": "103.76.245.0",
+      "event_id": "INC-AUTO-52387",
+      "timestamp": 1797616588,
+      "source_ip": "198.187.207.0",
+      "target_asset": "gateway-router-01",
+      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
+      "severity_score": 9.5,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-38468",
+      "timestamp": 1797615317,
+      "source_ip": "103.237.86.0",
       "target_asset": "auth-service-v2",
-      "alert_message": "Malicious C2 Beacon Ingress Connection",
-      "severity_score": 9.1,
+      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
+      "severity_score": 9.5,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-85393",
+      "timestamp": 1797616107,
+      "source_ip": "203.16.205.0",
+      "target_asset": "auth-service-v2",
+      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
+      "severity_score": 9.2,
       "soar_triggered": true
     }
   ]
