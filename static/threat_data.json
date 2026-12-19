@@ -1,45 +1,45 @@
 {
-  "timestamp": 1797700369,
+  "timestamp": 1797711364,
   "status": "NOMINAL",
   "active_threats": 4,
-  "blocked_ips": 1452329,
+  "blocked_ips": 1420904,
   "ci_runner": "Synapse-XDR Cloud Automation Engine",
   "pipeline": "secure",
   "events": [
     {
-      "event_id": "INC-AUTO-91611",
-      "timestamp": 1797700006,
-      "source_ip": "203.26.104.0",
-      "target_asset": "prod-worker-db-04",
+      "event_id": "INC-AUTO-21785",
+      "timestamp": 1797708713,
+      "source_ip": "203.18.36.0",
+      "target_asset": "payment-gateway-api",
       "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
       "severity_score": 8.8,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-25921",
-      "timestamp": 1797699757,
-      "source_ip": "103.181.172.0",
+      "event_id": "INC-AUTO-11535",
+      "timestamp": 1797709902,
+      "source_ip": "202.49.184.0",
       "target_asset": "payment-gateway-api",
-      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
-      "severity_score": 9.2,
+      "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
+      "severity_score": 8.8,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-24619",
-      "timestamp": 1797699297,
-      "source_ip": "203.31.26.0",
-      "target_asset": "gateway-router-01",
-      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
-      "severity_score": 9.2,
+      "event_id": "INC-AUTO-60167",
+      "timestamp": 1797710689,
+      "source_ip": "45.194.92.0",
+      "target_asset": "cluster-master-node",
+      "alert_message": "Ransomware Process Activity: Unauthorized File Encryption",
+      "severity_score": 9.9,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-37819",
-      "timestamp": 1797697930,
-      "source_ip": "203.28.96.0",
-      "target_asset": "prod-worker-db-04",
-      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
-      "severity_score": 9.5,
+      "event_id": "INC-AUTO-99437",
+      "timestamp": 1797709947,
+      "source_ip": "203.33.216.0",
+      "target_asset": "payment-gateway-api",
+      "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
+      "severity_score": 8.8,
       "soar_triggered": true
     }
   ]
