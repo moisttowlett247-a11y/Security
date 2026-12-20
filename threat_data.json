@@ -1,54 +1,36 @@
 {
-  "timestamp": 1797721369,
+  "timestamp": 1797731270,
   "status": "NOMINAL",
-  "active_threats": 5,
-  "blocked_ips": 1428405,
+  "active_threats": 3,
+  "blocked_ips": 1450063,
   "ci_runner": "Synapse-XDR Cloud Automation Engine",
   "pipeline": "secure",
   "events": [
     {
-      "event_id": "INC-AUTO-32323",
-      "timestamp": 1797720312,
-      "source_ip": "91.206.169.0",
-      "target_asset": "cluster-master-node",
+      "event_id": "INC-AUTO-44676",
+      "timestamp": 1797727755,
+      "source_ip": "203.26.88.0",
+      "target_asset": "gateway-router-01",
+      "alert_message": "Ransomware Process Activity: Unauthorized File Encryption",
+      "severity_score": 9.9,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-58455",
+      "timestamp": 1797729936,
+      "source_ip": "200.9.206.0",
+      "target_asset": "payment-gateway-api",
       "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
       "severity_score": 8.8,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-75340",
-      "timestamp": 1797720570,
-      "source_ip": "103.55.84.0",
+      "event_id": "INC-AUTO-15082",
+      "timestamp": 1797731150,
+      "source_ip": "216.25.90.0",
       "target_asset": "cluster-master-node",
-      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
-      "severity_score": 8.6,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-25289",
-      "timestamp": 1797719116,
-      "source_ip": "205.196.112.0",
-      "target_asset": "gateway-router-01",
-      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
-      "severity_score": 9.5,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-52132",
-      "timestamp": 1797717949,
-      "source_ip": "202.49.37.0",
-      "target_asset": "cluster-master-node",
-      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
-      "severity_score": 8.6,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-76387",
-      "timestamp": 1797718493,
-      "source_ip": "203.33.31.0",
-      "target_asset": "auth-service-v2",
-      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
-      "severity_score": 8.6,
+      "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
+      "severity_score": 8.8,
       "soar_triggered": true
     }
   ]
