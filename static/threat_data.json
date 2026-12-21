@@ -1,33 +1,51 @@
 {
-  "timestamp": 1797821142,
+  "timestamp": 1797846188,
   "status": "NOMINAL",
-  "active_threats": 3,
-  "blocked_ips": 1417134,
+  "active_threats": 5,
+  "blocked_ips": 1413744,
   "ci_runner": "Synapse-XDR Cloud Automation Engine",
   "pipeline": "secure",
   "events": [
     {
-      "event_id": "INC-AUTO-68640",
-      "timestamp": 1797820563,
-      "source_ip": "205.196.104.0",
-      "target_asset": "payment-gateway-api",
-      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
-      "severity_score": 9.2,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-97986",
-      "timestamp": 1797818605,
-      "source_ip": "203.55.177.0",
+      "event_id": "INC-AUTO-13120",
+      "timestamp": 1797844001,
+      "source_ip": "185.243.96.0",
       "target_asset": "cluster-master-node",
-      "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
-      "severity_score": 8.8,
+      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
+      "severity_score": 8.6,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-81538",
-      "timestamp": 1797819871,
-      "source_ip": "204.61.96.0",
+      "event_id": "INC-AUTO-90738",
+      "timestamp": 1797842946,
+      "source_ip": "168.196.240.0",
+      "target_asset": "auth-service-v2",
+      "alert_message": "Malicious C2 Beacon Ingress Connection",
+      "severity_score": 9.1,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-86141",
+      "timestamp": 1797845958,
+      "source_ip": "103.188.132.0",
+      "target_asset": "auth-service-v2",
+      "alert_message": "Ransomware Process Activity: Unauthorized File Encryption",
+      "severity_score": 9.9,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-21780",
+      "timestamp": 1797845964,
+      "source_ip": "200.71.124.0",
+      "target_asset": "cluster-master-node",
+      "alert_message": "Malicious C2 Beacon Ingress Connection",
+      "severity_score": 9.1,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-24018",
+      "timestamp": 1797843992,
+      "source_ip": "192.101.187.0",
       "target_asset": "payment-gateway-api",
       "alert_message": "Brute Force SSH Login Attempt Detected",
       "severity_score": 7.5,
