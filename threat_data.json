@@ -1,63 +1,72 @@
 {
-  "timestamp": 1797973026,
+  "timestamp": 1797987182,
   "status": "NOMINAL",
-  "active_threats": 6,
-  "blocked_ips": 1440006,
+  "active_threats": 7,
+  "blocked_ips": 1424545,
   "ci_runner": "Synapse-XDR Cloud Automation Engine",
   "pipeline": "secure",
   "events": [
     {
-      "event_id": "INC-AUTO-57250",
-      "timestamp": 1797971132,
-      "source_ip": "213.177.179.0",
-      "target_asset": "auth-service-v2",
-      "alert_message": "Ransomware Process Activity: Unauthorized File Encryption",
-      "severity_score": 9.9,
+      "event_id": "INC-AUTO-38469",
+      "timestamp": 1797985407,
+      "source_ip": "205.210.249.0",
+      "target_asset": "cluster-master-node",
+      "alert_message": "Malicious C2 Beacon Ingress Connection",
+      "severity_score": 9.1,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-15850",
-      "timestamp": 1797971916,
-      "source_ip": "203.29.184.0",
+      "event_id": "INC-AUTO-57309",
+      "timestamp": 1797987107,
+      "source_ip": "205.196.151.0",
+      "target_asset": "prod-worker-db-04",
+      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
+      "severity_score": 9.2,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-75869",
+      "timestamp": 1797983999,
+      "source_ip": "204.110.176.0",
       "target_asset": "gateway-router-01",
       "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
       "severity_score": 8.8,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-53194",
-      "timestamp": 1797972228,
-      "source_ip": "203.26.117.0",
-      "target_asset": "prod-worker-db-04",
+      "event_id": "INC-AUTO-62121",
+      "timestamp": 1797986475,
+      "source_ip": "203.28.130.0",
+      "target_asset": "auth-service-v2",
       "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
       "severity_score": 8.8,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-78585",
-      "timestamp": 1797970338,
-      "source_ip": "58.2.0.0",
-      "target_asset": "prod-worker-db-04",
-      "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
-      "severity_score": 8.8,
+      "event_id": "INC-AUTO-78106",
+      "timestamp": 1797985482,
+      "source_ip": "203.22.204.0",
+      "target_asset": "cluster-master-node",
+      "alert_message": "Malicious C2 Beacon Ingress Connection",
+      "severity_score": 9.1,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-77421",
-      "timestamp": 1797972260,
-      "source_ip": "103.97.156.0",
+      "event_id": "INC-AUTO-67468",
+      "timestamp": 1797985881,
+      "source_ip": "103.191.232.0",
+      "target_asset": "payment-gateway-api",
+      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
+      "severity_score": 8.6,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-94692",
+      "timestamp": 1797983866,
+      "source_ip": "103.198.186.0",
       "target_asset": "payment-gateway-api",
       "alert_message": "Ransomware Process Activity: Unauthorized File Encryption",
       "severity_score": 9.9,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-82572",
-      "timestamp": 1797970021,
-      "source_ip": "202.14.154.0",
-      "target_asset": "payment-gateway-api",
-      "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
-      "severity_score": 8.8,
       "soar_triggered": true
     }
   ]
