@@ -1,61 +1,70 @@
 {
-  "timestamp": 1798249317,
+  "timestamp": 1798271380,
   "status": "NOMINAL",
-  "active_threats": 6,
-  "blocked_ips": 1452695,
+  "active_threats": 7,
+  "blocked_ips": 1436706,
   "ci_runner": "Synapse-XDR Cloud Automation Engine",
   "pipeline": "secure",
   "events": [
     {
-      "event_id": "INC-AUTO-86918",
-      "timestamp": 1798249017,
-      "source_ip": "168.151.158.0",
-      "target_asset": "gateway-router-01",
-      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
-      "severity_score": 9.2,
+      "event_id": "INC-AUTO-44579",
+      "timestamp": 1798269263,
+      "source_ip": "119.58.0.0",
+      "target_asset": "auth-service-v2",
+      "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
+      "severity_score": 8.8,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-92163",
-      "timestamp": 1798245778,
-      "source_ip": "163.61.216.0",
-      "target_asset": "payment-gateway-api",
-      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
-      "severity_score": 9.2,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-34841",
-      "timestamp": 1798247821,
-      "source_ip": "103.187.72.0",
-      "target_asset": "prod-worker-db-04",
-      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
-      "severity_score": 8.6,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-85817",
-      "timestamp": 1798248692,
-      "source_ip": "10.0.0.0",
-      "target_asset": "payment-gateway-api",
-      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
-      "severity_score": 9.5,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-74659",
-      "timestamp": 1798245982,
-      "source_ip": "199.84.64.0",
-      "target_asset": "gateway-router-01",
+      "event_id": "INC-AUTO-51024",
+      "timestamp": 1798271122,
+      "source_ip": "107.150.72.0",
+      "target_asset": "cluster-master-node",
       "alert_message": "Malicious C2 Beacon Ingress Connection",
       "severity_score": 9.1,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-68347",
-      "timestamp": 1798245804,
-      "source_ip": "203.25.79.0",
+      "event_id": "INC-AUTO-23462",
+      "timestamp": 1798271127,
+      "source_ip": "203.32.216.0",
       "target_asset": "auth-service-v2",
+      "alert_message": "Ransomware Process Activity: Unauthorized File Encryption",
+      "severity_score": 9.9,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-92318",
+      "timestamp": 1798269447,
+      "source_ip": "89.39.69.0",
+      "target_asset": "auth-service-v2",
+      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
+      "severity_score": 9.5,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-34983",
+      "timestamp": 1798270838,
+      "source_ip": "103.7.44.0",
+      "target_asset": "auth-service-v2",
+      "alert_message": "Malicious C2 Beacon Ingress Connection",
+      "severity_score": 9.1,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-10023",
+      "timestamp": 1798268475,
+      "source_ip": "154.216.188.0",
+      "target_asset": "payment-gateway-api",
+      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
+      "severity_score": 8.6,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-19588",
+      "timestamp": 1798271198,
+      "source_ip": "103.195.144.0",
+      "target_asset": "gateway-router-01",
       "alert_message": "Brute Force SSH Login Attempt Detected",
       "severity_score": 7.5,
       "soar_triggered": false
