@@ -1,82 +1,55 @@
 {
-  "timestamp": 1798357982,
+  "timestamp": 1798383211,
   "status": "NOMINAL",
-  "active_threats": 8,
-  "blocked_ips": 1419513,
+  "active_threats": 5,
+  "blocked_ips": 1445147,
   "ci_runner": "Synapse-XDR Cloud Automation Engine",
   "pipeline": "secure",
   "events": [
     {
-      "event_id": "INC-AUTO-46300",
-      "timestamp": 1798355348,
-      "source_ip": "176.223.116.0",
+      "event_id": "INC-AUTO-19502",
+      "timestamp": 1798379875,
+      "source_ip": "157.148.116.0",
+      "target_asset": "cluster-master-node",
+      "alert_message": "Malicious C2 Beacon Ingress Connection",
+      "severity_score": 9.1,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-55513",
+      "timestamp": 1798380434,
+      "source_ip": "119.27.192.0",
+      "target_asset": "payment-gateway-api",
+      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
+      "severity_score": 9.2,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-45959",
+      "timestamp": 1798380839,
+      "source_ip": "86.107.193.0",
       "target_asset": "prod-worker-db-04",
       "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
       "severity_score": 8.8,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-55416",
-      "timestamp": 1798357607,
-      "source_ip": "198.15.32.0",
+      "event_id": "INC-AUTO-82092",
+      "timestamp": 1798382216,
+      "source_ip": "103.58.68.0",
       "target_asset": "gateway-router-01",
-      "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
-      "severity_score": 8.8,
+      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
+      "severity_score": 8.6,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-79350",
-      "timestamp": 1798355326,
-      "source_ip": "203.17.9.0",
+      "event_id": "INC-AUTO-20207",
+      "timestamp": 1798383123,
+      "source_ip": "192.40.29.0",
       "target_asset": "payment-gateway-api",
-      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
-      "severity_score": 9.5,
+      "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
+      "severity_score": 9.2,
       "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-31624",
-      "timestamp": 1798355885,
-      "source_ip": "202.12.125.0",
-      "target_asset": "prod-worker-db-04",
-      "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
-      "severity_score": 8.8,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-60841",
-      "timestamp": 1798356733,
-      "source_ip": "204.75.228.0",
-      "target_asset": "prod-worker-db-04",
-      "alert_message": "Brute Force SSH Login Attempt Detected",
-      "severity_score": 7.5,
-      "soar_triggered": false
-    },
-    {
-      "event_id": "INC-AUTO-83001",
-      "timestamp": 1798357515,
-      "source_ip": "203.25.156.0",
-      "target_asset": "cluster-master-node",
-      "alert_message": "Brute Force SSH Login Attempt Detected",
-      "severity_score": 7.5,
-      "soar_triggered": false
-    },
-    {
-      "event_id": "INC-AUTO-92396",
-      "timestamp": 1798356495,
-      "source_ip": "46.173.240.0",
-      "target_asset": "cluster-master-node",
-      "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
-      "severity_score": 8.8,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-62805",
-      "timestamp": 1798355654,
-      "source_ip": "203.7.168.0",
-      "target_asset": "payment-gateway-api",
-      "alert_message": "Brute Force SSH Login Attempt Detected",
-      "severity_score": 7.5,
-      "soar_triggered": false
     }
   ]
 }
