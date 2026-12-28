@@ -1,45 +1,36 @@
 {
-  "timestamp": 1798411962,
+  "timestamp": 1798424878,
   "status": "NOMINAL",
-  "active_threats": 4,
-  "blocked_ips": 1431830,
+  "active_threats": 3,
+  "blocked_ips": 1449247,
   "ci_runner": "Synapse-XDR Cloud Automation Engine",
   "pipeline": "secure",
   "events": [
     {
-      "event_id": "INC-AUTO-92717",
-      "timestamp": 1798410269,
-      "source_ip": "203.31.212.0",
-      "target_asset": "prod-worker-db-04",
-      "alert_message": "Malicious C2 Beacon Ingress Connection",
-      "severity_score": 9.1,
+      "event_id": "INC-AUTO-53082",
+      "timestamp": 1798423154,
+      "source_ip": "202.21.143.0",
+      "target_asset": "auth-service-v2",
+      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
+      "severity_score": 8.6,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-58178",
-      "timestamp": 1798409194,
-      "source_ip": "103.221.236.0",
+      "event_id": "INC-AUTO-57516",
+      "timestamp": 1798421993,
+      "source_ip": "202.122.64.0",
       "target_asset": "cluster-master-node",
+      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
+      "severity_score": 9.5,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-55660",
+      "timestamp": 1798421943,
+      "source_ip": "204.19.38.0",
+      "target_asset": "payment-gateway-api",
       "alert_message": "SQL Injection Vector Exploit via /api/v2/users",
       "severity_score": 9.2,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-96141",
-      "timestamp": 1798411553,
-      "source_ip": "193.233.200.0",
-      "target_asset": "prod-worker-db-04",
-      "alert_message": "Brute Force SSH Login Attempt Detected",
-      "severity_score": 7.5,
-      "soar_triggered": false
-    },
-    {
-      "event_id": "INC-AUTO-32785",
-      "timestamp": 1798409145,
-      "source_ip": "198.160.216.0",
-      "target_asset": "prod-worker-db-04",
-      "alert_message": "Malicious C2 Beacon Ingress Connection",
-      "severity_score": 9.1,
       "soar_triggered": true
     }
   ]
