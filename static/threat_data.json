@@ -1,63 +1,63 @@
 {
-  "timestamp": 1798588150,
+  "timestamp": 1798602388,
   "status": "NOMINAL",
   "active_threats": 6,
-  "blocked_ips": 1435002,
+  "blocked_ips": 1407472,
   "ci_runner": "Synapse-XDR Cloud Automation Engine",
   "pipeline": "secure",
   "events": [
     {
-      "event_id": "INC-AUTO-52329",
-      "timestamp": 1798587649,
-      "source_ip": "203.8.1.0",
-      "target_asset": "cluster-master-node",
+      "event_id": "INC-AUTO-43681",
+      "timestamp": 1798599968,
+      "source_ip": "103.150.230.0",
+      "target_asset": "prod-worker-db-04",
+      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
+      "severity_score": 9.5,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-94283",
+      "timestamp": 1798602221,
+      "source_ip": "192.245.219.0",
+      "target_asset": "auth-service-v2",
+      "alert_message": "Living-off-the-Land (LotL) Suspicious PowerShell Spawn",
+      "severity_score": 8.8,
+      "soar_triggered": true
+    },
+    {
+      "event_id": "INC-AUTO-35254",
+      "timestamp": 1798601563,
+      "source_ip": "202.20.112.0",
+      "target_asset": "prod-worker-db-04",
       "alert_message": "Malicious C2 Beacon Ingress Connection",
       "severity_score": 9.1,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-91779",
-      "timestamp": 1798584589,
-      "source_ip": "23.146.242.0",
+      "event_id": "INC-AUTO-87024",
+      "timestamp": 1798599920,
+      "source_ip": "203.30.154.0",
       "target_asset": "gateway-router-01",
-      "alert_message": "Unauthorized Privilege Escalation via SUID Binary",
-      "severity_score": 8.6,
-      "soar_triggered": true
+      "alert_message": "Brute Force SSH Login Attempt Detected",
+      "severity_score": 7.5,
+      "soar_triggered": false
     },
     {
-      "event_id": "INC-AUTO-53667",
-      "timestamp": 1798585657,
-      "source_ip": "101.36.96.0",
+      "event_id": "INC-AUTO-49159",
+      "timestamp": 1798599742,
+      "source_ip": "103.149.188.0",
       "target_asset": "gateway-router-01",
-      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
-      "severity_score": 9.5,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-22416",
-      "timestamp": 1798587917,
-      "source_ip": "168.151.68.0",
-      "target_asset": "payment-gateway-api",
-      "alert_message": "Distributed Denial of Service (DDoS) SYN Flood Attack",
-      "severity_score": 9.5,
-      "soar_triggered": true
-    },
-    {
-      "event_id": "INC-AUTO-92109",
-      "timestamp": 1798585299,
-      "source_ip": "103.148.4.0",
-      "target_asset": "auth-service-v2",
       "alert_message": "Ransomware Process Activity: Unauthorized File Encryption",
       "severity_score": 9.9,
       "soar_triggered": true
     },
     {
-      "event_id": "INC-AUTO-40447",
-      "timestamp": 1798586693,
-      "source_ip": "148.178.0.0",
-      "target_asset": "cluster-master-node",
-      "alert_message": "Malicious C2 Beacon Ingress Connection",
-      "severity_score": 9.1,
+      "event_id": "INC-AUTO-34995",
+      "timestamp": 1798602363,
+      "source_ip": "202.37.240.0",
+      "target_asset": "gateway-router-01",
+      "alert_message": "Ransomware Process Activity: Unauthorized File Encryption",
+      "severity_score": 9.9,
       "soar_triggered": true
     }
   ]
